@@ -1,0 +1,20 @@
+✗ matma dodawanie
+    MA BYĆ RÓWNE: oczekiwane 5, a jest 4
+    MA BYĆ RÓWNE: oczekiwane "pięć", a jest "cztery"
+✗ matma dzielenie
+    wyjątek: dzielenie przez zero
+✓ matma mnożenie
+✗ MA_RZUCIĆ: nic nie rzuciło
+
+Oblane:
+  1) matma dodawanie
+     MA BYĆ RÓWNE: oczekiwane 5, a jest 4
+  2) matma dodawanie
+     MA BYĆ RÓWNE: oczekiwane "pięć", a jest "cztery"
+  3) matma dzielenie
+     wyjątek: dzielenie przez zero
+  4) asercja
+     MA_RZUCIĆ: nic nie rzuciło
+
+Zaliczone: 1, oblane: 3, pominięte: 0
+BABKA NIEZADOWOLONA!
